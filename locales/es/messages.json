@@ -1,0 +1,163 @@
+{
+  "extensionName": {
+    "message": "CleanCopy",
+    "description": "Nombre de la extensión"
+  },
+  "extensionDescription": {
+    "message": "Limpiar y formatear texto copiado",
+    "description": "Descripción de la extensión"
+  },
+  "popupTitle": {
+    "message": "CleanCopy",
+    "description": "Título del popup"
+  },
+  "cleanClipboard": {
+    "message": "Limpiar Portapapeles",
+    "description": "Botón para limpiar portapapeles"
+  },
+  "textCleaned": {
+    "message": "¡Texto limpiado y copiado!",
+    "description": "Mensaje de éxito"
+  },
+  "error": {
+    "message": "Error",
+    "description": "Prefijo de error"
+  },
+  "selectLanguage": {
+    "message": "Idioma",
+    "description": "Etiqueta del selector de idioma"
+  },
+  "english": {
+    "message": "Inglés",
+    "description": "Idioma inglés"
+  },
+  "portuguese": {
+    "message": "Portugués",
+    "description": "Idioma portugués"
+  },
+  "spanish": {
+    "message": "Español",
+    "description": "Idioma español"
+  },
+  "viewDashboard": {
+    "message": "Ver Dashboard",
+    "description": "Enlace para ver dashboard"
+  },
+  "dashboardTitle": {
+    "message": "Dashboard",
+    "description": "Título del dashboard"
+  },
+  "statistics": {
+    "message": "Estadísticas",
+    "description": "Pestaña de estadísticas"
+  },
+  "premium": {
+    "message": "Premium",
+    "description": "Pestaña premium"
+  },
+  "settings": {
+    "message": "Configuración",
+    "description": "Pestaña de configuración"
+  },
+  "totalCleans": {
+    "message": "Total de Limpiezas",
+    "description": "Estadística de total de limpiezas"
+  },
+  "charactersSaved": {
+    "message": "Caracteres Ahorrados",
+    "description": "Estadística de caracteres ahorrados"
+  },
+  "averageDaily": {
+    "message": "Promedio Diario",
+    "description": "Estadística de promedio diario"
+  },
+  "daysActive": {
+    "message": "Días Activos",
+    "description": "Estadística de días activos"
+  },
+  "allTime": {
+    "message": "Desde siempre",
+    "description": "Etiqueta de desde siempre"
+  },
+  "totalReduction": {
+    "message": "Reducción total",
+    "description": "Etiqueta de reducción total"
+  },
+  "cleansPerDay": {
+    "message": "Limpiezas por día",
+    "description": "Etiqueta de limpiezas por día"
+  },
+  "sinceInstall": {
+    "message": "Desde la instalación",
+    "description": "Etiqueta desde instalación"
+  },
+  "usageChart": {
+    "message": "Gráfico de Uso (Últimos 7 Días)",
+    "description": "Título del gráfico de uso"
+  },
+  "dailyLimitReached": {
+    "message": "Límite diario alcanzado",
+    "description": "Mensaje de límite diario alcanzado"
+  },
+  "emptyClipboard": {
+    "message": "El portapapeles está vacío",
+    "description": "Mensaje de portapapeles vacío"
+  },
+  "remaining": {
+    "message": "restantes",
+    "description": "Etiqueta de restantes"
+  },
+  "limitReached": {
+    "message": "Límite Alcanzado",
+    "description": "Texto del botón de límite alcanzado"
+  },
+  "upgradeTitle": {
+    "message": "Actualizar a Pro",
+    "description": "Título de actualización"
+  },
+  "upgradeDescription": {
+    "message": "Desbloquea limpiezas ilimitadas y funciones avanzadas",
+    "description": "Descripción de actualización"
+  },
+  "upgradeNow": {
+    "message": "Actualizar Ahora",
+    "description": "Botón de actualización"
+  },
+  "premiumFeatures": {
+    "message": "Funciones Premium",
+    "description": "Título de funciones premium"
+  },
+  "featureUnlimited": {
+    "message": "Limpiezas diarias ilimitadas",
+    "description": "Función ilimitada"
+  },
+  "featureAdvanced": {
+    "message": "Modos avanzados de limpieza",
+    "description": "Función avanzada"
+  },
+  "featureCustom": {
+    "message": "Reglas personalizadas de limpieza",
+    "description": "Función personalizada"
+  },
+  "featureBatch": {
+    "message": "Limpieza por lotes",
+    "description": "Función por lotes"
+  },
+  "featureExport": {
+    "message": "Exportar estadísticas",
+    "description": "Función de exportación"
+  },
+  "featurePriority": {
+    "message": "Soporte prioritario",
+    "description": "Función de soporte"
+  },
+  "resetStatistics": {
+    "message": "Restablecer Estadísticas",
+    "description": "Botón de restablecer estadísticas"
+  },
+  "upgradeForUnlimited": {
+    "message": "Actualiza a Pro para limpiezas ilimitadas.",
+    "description": "Sugerencia de actualización"
+  }
+}
+

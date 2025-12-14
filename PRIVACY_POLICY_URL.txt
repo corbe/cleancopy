@@ -1,0 +1,24 @@
+SOLUÇÃO RÁPIDA - Use GitHub Gist:
+
+1. Acesse: https://gist.github.com
+2. Faça login com sua conta GitHub
+3. Cole o conteúdo abaixo no campo de texto
+4. Dê um nome: "CleanCopy Privacy Policy"
+5. Marque como "Create public gist"
+6. Clique "Create gist"
+7. Copie a URL raw do gist criado
+8. Use essa URL no formulário da Chrome Web Store
+
+OU
+
+Se você tem um site próprio, hospede o arquivo PRIVACY_POLICY.md lá e use:
+https://seu-site.com/privacy
+
+OU
+
+Use um serviço de hospedagem gratuita como:
+- GitHub Pages
+- Netlify
+- Vercel
+- Pastebin (temporário)
+

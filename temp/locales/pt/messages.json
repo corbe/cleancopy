@@ -1,0 +1,163 @@
+{
+  "extensionName": {
+    "message": "CleanCopy",
+    "description": "Nome da extensão"
+  },
+  "extensionDescription": {
+    "message": "Limpa e formata texto copiado",
+    "description": "Descrição da extensão"
+  },
+  "popupTitle": {
+    "message": "CleanCopy",
+    "description": "Título do popup"
+  },
+  "cleanClipboard": {
+    "message": "Limpar Área de Transferência",
+    "description": "Botão para limpar área de transferência"
+  },
+  "textCleaned": {
+    "message": "Texto limpo e copiado!",
+    "description": "Mensagem de sucesso"
+  },
+  "error": {
+    "message": "Erro",
+    "description": "Prefixo de erro"
+  },
+  "selectLanguage": {
+    "message": "Idioma",
+    "description": "Rótulo do seletor de idioma"
+  },
+  "english": {
+    "message": "Inglês",
+    "description": "Idioma inglês"
+  },
+  "portuguese": {
+    "message": "Português",
+    "description": "Idioma português"
+  },
+  "spanish": {
+    "message": "Espanhol",
+    "description": "Idioma espanhol"
+  },
+  "viewDashboard": {
+    "message": "Ver Dashboard",
+    "description": "Link para ver dashboard"
+  },
+  "dashboardTitle": {
+    "message": "Dashboard",
+    "description": "Título do dashboard"
+  },
+  "statistics": {
+    "message": "Estatísticas",
+    "description": "Aba de estatísticas"
+  },
+  "premium": {
+    "message": "Premium",
+    "description": "Aba premium"
+  },
+  "settings": {
+    "message": "Configurações",
+    "description": "Aba de configurações"
+  },
+  "totalCleans": {
+    "message": "Total de Limpezas",
+    "description": "Estatística de total de limpezas"
+  },
+  "charactersSaved": {
+    "message": "Caracteres Economizados",
+    "description": "Estatística de caracteres economizados"
+  },
+  "averageDaily": {
+    "message": "Média Diária",
+    "description": "Estatística de média diária"
+  },
+  "daysActive": {
+    "message": "Dias Ativos",
+    "description": "Estatística de dias ativos"
+  },
+  "allTime": {
+    "message": "Desde sempre",
+    "description": "Rótulo de desde sempre"
+  },
+  "totalReduction": {
+    "message": "Redução total",
+    "description": "Rótulo de redução total"
+  },
+  "cleansPerDay": {
+    "message": "Limpezas por dia",
+    "description": "Rótulo de limpezas por dia"
+  },
+  "sinceInstall": {
+    "message": "Desde a instalação",
+    "description": "Rótulo desde instalação"
+  },
+  "usageChart": {
+    "message": "Gráfico de Uso (Últimos 7 Dias)",
+    "description": "Título do gráfico de uso"
+  },
+  "dailyLimitReached": {
+    "message": "Limite diário atingido",
+    "description": "Mensagem de limite diário atingido"
+  },
+  "emptyClipboard": {
+    "message": "Área de transferência está vazia",
+    "description": "Mensagem de área de transferência vazia"
+  },
+  "remaining": {
+    "message": "restantes",
+    "description": "Rótulo de restantes"
+  },
+  "limitReached": {
+    "message": "Limite Atingido",
+    "description": "Texto do botão de limite atingido"
+  },
+  "upgradeTitle": {
+    "message": "Faça Upgrade para Pro",
+    "description": "Título de upgrade"
+  },
+  "upgradeDescription": {
+    "message": "Desbloqueie limpezas ilimitadas e recursos avançados",
+    "description": "Descrição de upgrade"
+  },
+  "upgradeNow": {
+    "message": "Fazer Upgrade Agora",
+    "description": "Botão de upgrade"
+  },
+  "premiumFeatures": {
+    "message": "Recursos Premium",
+    "description": "Título de recursos premium"
+  },
+  "featureUnlimited": {
+    "message": "Limpezas diárias ilimitadas",
+    "description": "Recurso ilimitado"
+  },
+  "featureAdvanced": {
+    "message": "Modos avançados de limpeza",
+    "description": "Recurso avançado"
+  },
+  "featureCustom": {
+    "message": "Regras personalizadas de limpeza",
+    "description": "Recurso personalizado"
+  },
+  "featureBatch": {
+    "message": "Limpeza em lote",
+    "description": "Recurso em lote"
+  },
+  "featureExport": {
+    "message": "Exportar estatísticas",
+    "description": "Recurso de exportação"
+  },
+  "featurePriority": {
+    "message": "Suporte prioritário",
+    "description": "Recurso de suporte"
+  },
+  "resetStatistics": {
+    "message": "Redefinir Estatísticas",
+    "description": "Botão de redefinir estatísticas"
+  },
+  "upgradeForUnlimited": {
+    "message": "Faça upgrade para Pro para limpezas ilimitadas.",
+    "description": "Sugestão de upgrade"
+  }
+}
+

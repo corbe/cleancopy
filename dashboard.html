@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="dashboardTitle">CleanCopy Dashboard</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      width: 600px;
+      min-height: 500px;
+      padding: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: #333;
+    }
+    .container {
+      background: white;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 24px;
+      color: #333;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .tabs {
+      display: flex;
+      border-bottom: 2px solid #eee;
+      margin-bottom: 20px;
+    }
+    .tab {
+      padding: 12px 20px;
+      cursor: pointer;
+      border: none;
+      background: none;
+      font-size: 14px;
+      color: #666;
+      border-bottom: 2px solid transparent;
+      margin-bottom: -2px;
+      transition: all 0.2s;
+    }
+    .tab.active {
+      color: #667eea;
+      border-bottom-color: #667eea;
+      font-weight: 600;
+    }
+    .tab-content {
+      display: none;
+    }
+    .tab-content.active {
+      display: block;
+    }
+    .stat-card {
+      background: #f8f9fa;
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .stat-card h3 {
+      font-size: 12px;
+      color: #666;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      letter-spacing: 0.5px;
+    }
+    .stat-value {
+      font-size: 32px;
+      font-weight: 700;
+      color: #333;
+    }
+    .stat-label {
+      font-size: 14px;
+      color: #999;
+      margin-top: 4px;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .premium-badge {
+      background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+      color: white;
+      padding: 4px 12px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .upgrade-banner {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .upgrade-banner h2 {
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+    .upgrade-banner p {
+      font-size: 14px;
+      opacity: 0.9;
+      margin-bottom: 16px;
+    }
+    .btn {
+      padding: 12px 24px;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-primary {
+      background: white;
+      color: #667eea;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .usage-chart {
+      height: 200px;
+      background: #f8f9fa;
+      border-radius: 8px;
+      display: flex;
+      align-items: flex-end;
+      padding: 16px;
+      gap: 4px;
+    }
+    .chart-bar {
+      flex: 1;
+      background: #667eea;
+      border-radius: 4px 4px 0 0;
+      min-height: 4px;
+      transition: all 0.3s;
+    }
+    .chart-bar:hover {
+      background: #764ba2;
+    }
+    .limit-warning {
+      background: #fff3cd;
+      border: 1px solid #ffc107;
+      color: #856404;
+      padding: 12px;
+      border-radius: 6px;
+      margin-bottom: 16px;
+    }
+    .feature-list {
+      list-style: none;
+    }
+    .feature-list li {
+      padding: 8px 0;
+      border-bottom: 1px solid #eee;
+    }
+    .feature-list li:before {
+      content: "✓ ";
+      color: #4CAF50;
+      font-weight: bold;
+      margin-right: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>
+      <span data-i18n="dashboardTitle">Dashboard</span>
+      <span id="premiumBadge" class="premium-badge" style="display: none;">PRO</span>
+    </h1>
+
+    <div id="upgradeBanner" class="upgrade-banner" style="display: none;">
+      <h2 data-i18n="upgradeTitle">Upgrade to Pro</h2>
+      <p data-i18n="upgradeDescription">Unlock unlimited cleans and advanced features</p>
+      <button class="btn btn-primary" id="upgradeBtn" data-i18n="upgradeNow">Upgrade Now</button>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="stats" data-i18n="statistics">Statistics</button>
+      <button class="tab" data-tab="premium" data-i18n="premium">Premium</button>
+      <button class="tab" data-tab="settings" data-i18n="settings">Settings</button>
+    </div>
+
+    <div id="statsTab" class="tab-content active">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3 data-i18n="totalCleans">Total Cleans</h3>
+          <div class="stat-value" id="totalCleans">0</div>
+          <div class="stat-label" data-i18n="allTime">All time</div>
+        </div>
+        <div class="stat-card">
+          <h3 data-i18n="charactersSaved">Characters Saved</h3>
+          <div class="stat-value" id="charactersSaved">0</div>
+          <div class="stat-label" data-i18n="totalReduction">Total reduction</div>
+        </div>
+        <div class="stat-card">
+          <h3 data-i18n="averageDaily">Average Daily</h3>
+          <div class="stat-value" id="averageDaily">0</div>
+          <div class="stat-label" data-i18n="cleansPerDay">Cleans per day</div>
+        </div>
+        <div class="stat-card">
+          <h3 data-i18n="daysActive">Days Active</h3>
+          <div class="stat-value" id="daysActive">0</div>
+          <div class="stat-label" data-i18n="sinceInstall">Since install</div>
+        </div>
+      </div>
+
+      <div id="limitWarning" class="limit-warning" style="display: none;">
+        <strong data-i18n="limitReached">Daily limit reached!</strong>
+        <span data-i18n="upgradeForUnlimited">Upgrade to Pro for unlimited cleans.</span>
+      </div>
+
+      <div class="stat-card">
+        <h3 data-i18n="usageChart">Usage Chart (Last 7 Days)</h3>
+        <div class="usage-chart" id="usageChart"></div>
+      </div>
+    </div>
+
+    <div id="premiumTab" class="tab-content">
+      <h2 data-i18n="premiumFeatures">Premium Features</h2>
+      <ul class="feature-list">
+        <li data-i18n="featureUnlimited">Unlimited daily cleans</li>
+        <li data-i18n="featureAdvanced">Advanced cleaning modes</li>
+        <li data-i18n="featureCustom">Custom cleaning rules</li>
+        <li data-i18n="featureBatch">Batch text cleaning</li>
+        <li data-i18n="featureExport">Export statistics</li>
+        <li data-i18n="featurePriority">Priority support</li>
+      </ul>
+      <div style="margin-top: 24px;">
+        <button class="btn btn-primary" id="upgradeBtn2" data-i18n="upgradeNow">Upgrade Now</button>
+      </div>
+    </div>
+
+    <div id="settingsTab" class="tab-content">
+      <h2 data-i18n="settings">Settings</h2>
+      <div class="stat-card">
+        <label data-i18n="selectLanguage">Language</label>
+        <select id="languageSelect" style="width: 100%; padding: 8px; margin-top: 8px; border: 1px solid #ddd; border-radius: 4px;">
+          <option value="en" data-i18n="english">English</option>
+          <option value="pt" data-i18n="portuguese">Portuguese</option>
+          <option value="es" data-i18n="spanish">Spanish</option>
+        </select>
+      </div>
+      <div class="stat-card" style="margin-top: 16px;">
+        <button class="btn" id="resetStatsBtn" style="background: #f8f9fa; color: #333; width: 100%;" data-i18n="resetStatistics">Reset Statistics</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="analytics.js"></script>
+  <script src="premium.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>
+

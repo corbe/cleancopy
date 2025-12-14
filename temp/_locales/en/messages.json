@@ -1,0 +1,43 @@
+{
+  "extensionName": {
+    "message": "CleanCopy",
+    "description": "Extension name"
+  },
+  "extensionDescription": {
+    "message": "Clean and format copied text",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "CleanCopy",
+    "description": "Popup title"
+  },
+  "cleanClipboard": {
+    "message": "Clean Clipboard",
+    "description": "Button to clean clipboard"
+  },
+  "textCleaned": {
+    "message": "Text cleaned and copied!",
+    "description": "Success message"
+  },
+  "error": {
+    "message": "Error",
+    "description": "Error prefix"
+  },
+  "selectLanguage": {
+    "message": "Language",
+    "description": "Language selector label"
+  },
+  "english": {
+    "message": "English",
+    "description": "English language"
+  },
+  "portuguese": {
+    "message": "Portuguese",
+    "description": "Portuguese language"
+  },
+  "spanish": {
+    "message": "Spanish",
+    "description": "Spanish language"
+  }
+}
+

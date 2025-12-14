@@ -1,0 +1,43 @@
+{
+  "extensionName": {
+    "message": "CleanCopy",
+    "description": "Nome da extensão"
+  },
+  "extensionDescription": {
+    "message": "Limpa e formata texto copiado",
+    "description": "Descrição da extensão"
+  },
+  "popupTitle": {
+    "message": "CleanCopy",
+    "description": "Título do popup"
+  },
+  "cleanClipboard": {
+    "message": "Limpar Área de Transferência",
+    "description": "Botão para limpar área de transferência"
+  },
+  "textCleaned": {
+    "message": "Texto limpo e copiado!",
+    "description": "Mensagem de sucesso"
+  },
+  "error": {
+    "message": "Erro",
+    "description": "Prefixo de erro"
+  },
+  "selectLanguage": {
+    "message": "Idioma",
+    "description": "Rótulo do seletor de idioma"
+  },
+  "english": {
+    "message": "Inglês",
+    "description": "Idioma inglês"
+  },
+  "portuguese": {
+    "message": "Português",
+    "description": "Idioma português"
+  },
+  "spanish": {
+    "message": "Espanhol",
+    "description": "Idioma espanhol"
+  }
+}
+

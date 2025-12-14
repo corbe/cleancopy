@@ -1,0 +1,167 @@
+{
+  "extensionName": {
+    "message": "CleanCopy",
+    "description": "Extension name"
+  },
+  "extensionDescription": {
+    "message": "Clean and format copied text",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "CleanCopy",
+    "description": "Popup title"
+  },
+  "cleanClipboard": {
+    "message": "Clean Clipboard",
+    "description": "Button to clean clipboard"
+  },
+  "textCleaned": {
+    "message": "Text cleaned and copied!",
+    "description": "Success message"
+  },
+  "error": {
+    "message": "Error",
+    "description": "Error prefix"
+  },
+  "selectLanguage": {
+    "message": "Language",
+    "description": "Language selector label"
+  },
+  "english": {
+    "message": "English",
+    "description": "English language"
+  },
+  "portuguese": {
+    "message": "Portuguese",
+    "description": "Portuguese language"
+  },
+  "spanish": {
+    "message": "Spanish",
+    "description": "Spanish language"
+  },
+  "viewDashboard": {
+    "message": "View Dashboard",
+    "description": "Link to view dashboard"
+  },
+  "dashboardTitle": {
+    "message": "Dashboard",
+    "description": "Dashboard title"
+  },
+  "statistics": {
+    "message": "Statistics",
+    "description": "Statistics tab"
+  },
+  "premium": {
+    "message": "Premium",
+    "description": "Premium tab"
+  },
+  "settings": {
+    "message": "Settings",
+    "description": "Settings tab"
+  },
+  "totalCleans": {
+    "message": "Total Cleans",
+    "description": "Total cleans stat"
+  },
+  "charactersSaved": {
+    "message": "Characters Saved",
+    "description": "Characters saved stat"
+  },
+  "averageDaily": {
+    "message": "Average Daily",
+    "description": "Average daily stat"
+  },
+  "daysActive": {
+    "message": "Days Active",
+    "description": "Days active stat"
+  },
+  "allTime": {
+    "message": "All time",
+    "description": "All time label"
+  },
+  "totalReduction": {
+    "message": "Total reduction",
+    "description": "Total reduction label"
+  },
+  "cleansPerDay": {
+    "message": "Cleans per day",
+    "description": "Cleans per day label"
+  },
+  "sinceInstall": {
+    "message": "Since install",
+    "description": "Since install label"
+  },
+  "usageChart": {
+    "message": "Usage Chart (Last 7 Days)",
+    "description": "Usage chart title"
+  },
+  "dailyLimitReached": {
+    "message": "Daily limit reached",
+    "description": "Daily limit reached message"
+  },
+  "emptyClipboard": {
+    "message": "Clipboard is empty",
+    "description": "Empty clipboard message"
+  },
+  "remaining": {
+    "message": "remaining",
+    "description": "Remaining label"
+  },
+  "limitReached": {
+    "message": "Limit Reached",
+    "description": "Limit reached button text"
+  },
+  "upgradeTitle": {
+    "message": "Upgrade to Pro",
+    "description": "Upgrade title"
+  },
+  "upgradeDescription": {
+    "message": "Unlock unlimited cleans and advanced features",
+    "description": "Upgrade description"
+  },
+  "upgradeNow": {
+    "message": "Upgrade Now",
+    "description": "Upgrade button"
+  },
+  "premiumFeatures": {
+    "message": "Premium Features",
+    "description": "Premium features title"
+  },
+  "featureUnlimited": {
+    "message": "Unlimited daily cleans",
+    "description": "Unlimited feature"
+  },
+  "featureAdvanced": {
+    "message": "Advanced cleaning modes",
+    "description": "Advanced feature"
+  },
+  "featureCustom": {
+    "message": "Custom cleaning rules",
+    "description": "Custom feature"
+  },
+  "featureBatch": {
+    "message": "Batch text cleaning",
+    "description": "Batch feature"
+  },
+  "featureExport": {
+    "message": "Export statistics",
+    "description": "Export feature"
+  },
+  "featurePriority": {
+    "message": "Priority support",
+    "description": "Priority feature"
+  },
+  "resetStatistics": {
+    "message": "Reset Statistics",
+    "description": "Reset statistics button"
+  },
+  "limitReached": {
+    "message": "Daily limit reached!",
+    "description": "Limit reached warning"
+  },
+  "upgradeForUnlimited": {
+    "message": "Upgrade to Pro for unlimited cleans.",
+    "description": "Upgrade suggestion"
+  }
+}
+

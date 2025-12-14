@@ -1,0 +1,82 @@
+===========================================
+TEXTOS PRONTOS PARA COPIAR E COLAR
+===========================================
+
+NOME DA EXTENSÃO:
+-----------------
+CleanCopy
+
+
+DESCRIÇÃO CURTA (132 caracteres):
+-----------------------------------
+Clean and format copied text. Remove extra whitespace, normalize formatting. 
+Multi-language support. Free tier with premium options.
+
+
+DESCRIÇÃO DETALHADA:
+--------------------
+CleanCopy is a powerful Chrome extension that cleans and formats copied text 
+automatically. Perfect for writers, developers, and anyone who copies text 
+from web pages.
+
+KEY FEATURES:
+✓ One-click text cleaning
+✓ Remove extra whitespace and normalize formatting
+✓ Multi-language support (English, Portuguese, Spanish)
+✓ Usage statistics and analytics dashboard
+✓ Free tier: 50 cleans per day
+✓ Premium: Unlimited cleans + advanced features
+
+HOW IT WORKS:
+1. Copy any text to your clipboard
+2. Click the CleanCopy icon
+3. Click "Clean Clipboard"
+4. Paste your cleaned text!
+
+PERFECT FOR:
+• Writers and editors
+• Developers
+• Students and researchers
+• Content creators
+• Anyone who copies text frequently
+
+PRIVACY-FOCUSED:
+All data stored locally. No text transmitted to servers. Your privacy matters.
+
+UPGRADE TO PRO:
+• Unlimited daily cleans
+• Advanced cleaning modes
+• Custom cleaning rules
+• Batch text cleaning
+• Export statistics
+• Priority support
+
+Try CleanCopy today - it's free!
+
+
+CATEGORIA:
+----------
+Produtividade (Productivity)
+
+
+IDIOMAS:
+--------
+- Inglês (English) - Principal
+- Português (Portuguese)
+- Espanhol (Spanish)
+
+
+URL POLÍTICA DE PRIVACIDADE:
+-----------------------------
+https://raw.githubusercontent.com/corbe/cleancopy/main/PRIVACY_POLICY.md
+
+
+URL SUPORTE (Opcional):
+-----------------------
+https://github.com/corbe/cleancopy/issues
+
+
+WEBSITE (Opcional):
+-------------------
+https://github.com/corbe/cleancopy
+
